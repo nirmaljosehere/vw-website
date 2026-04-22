@@ -1,7 +1,6 @@
 {
   "mappings": [
-    "/content/vw-website/index:/",
-    "/content/vw-website/:/index/",
+    "/content/vw-website/:/",
     "/content/vw-website/configuration:/.helix/config.json",
     "/content/vw-website/metadata:/metadata.json",
     "/content/vw-website/redirects:/redirects.json",
